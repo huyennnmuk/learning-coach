@@ -1,0 +1,13 @@
+KNOWLEDGE MAP
+
+One row for each thing you learned. When you go up a level, change the row; do not add the same thing twice.
+Paste this whole file at the start of a chat with your learning coach, so it starts from what you know.
+
+Levels, from low to high: Remember, Understand, Apply, Analyze, Evaluate, Create.
+
+| Concept | Level reached | My summary (1-2 sentences) | Gaps left | Review question for next time | Date |
+|---|---|---|---|---|---|
+| (example) CDN | Evaluate | Like warehouses in many cities: each visitor gets the files from the nearest one, so pages load faster. | Not sure how to clear old files from it | If most visitors live in the same city as the server, is it still worth paying for? | 2026-12-01 |
+|  |  |  |  |  |  |
+|  |  |  |  |  |  |
+|  |  |  |  |  |  |
