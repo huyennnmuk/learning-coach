@@ -4,10 +4,12 @@ One row for each thing you learned. When you go up a level, change the row; do n
 Paste this whole file at the start of a chat with your learning coach, so it starts from what you know.
 
 Levels, from low to high: Remember, Understand, Apply, Analyze, Evaluate, Create.
+A level passed on the day you learned it is "(unconfirmed)" until a later review confirms it.
+Next review: 1 day after a new row or a wrong answer, then 3, 7, 21, 60 days after each right answer. Recall before you read your summary.
 
-| Concept | Level reached | My summary (1-2 sentences) | Gaps left | Review question for next time | Date |
-|---|---|---|---|---|---|
-| (example) CDN | Evaluate | Like warehouses in many cities: each visitor gets the files from the nearest one, so pages load faster. | Not sure how to clear old files from it | If most visitors live in the same city as the server, is it still worth paying for? | 2026-12-01 |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
+| Concept | Level reached | My summary (1-2 sentences) | Gaps left | Misconceptions | Review question for next time | Next review | Date |
+|---|---|---|---|---|---|---|---|
+| (example) CDN | Evaluate (unconfirmed) | Like warehouses in many cities: each visitor gets the files from the nearest one, so pages load faster. | Not sure how to clear old files from it | Thought it also speeds up the database | If most visitors live in the same city as the server, is it still worth paying for? | 2026-12-02 (1d) | 2026-12-01 |
+|  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |
