@@ -1,5 +1,15 @@
 # Learning coach
 
+**Keep what you learn, in your own words.**
+
+Most AI explanations are gone by next week. This coach has you explain the idea back, then
+keeps a map of what you actually know. Ask the dumb question: it still gives you the answer
+when you ask for it.
+
+- **It is** a coach you paste into Claude, ChatGPT or another chatbot. It checks what you know, has you explain it back and writes one row for your knowledge map.
+- **It is not** an assistant that does it for you, and not an app: nothing to install, and the map is yours.
+- **It is not tested with readers yet.** It is built on methods with strong evidence, but nobody has measured what it does for your learning.
+
 A coach that runs inside the AI tool you already use. Before it explains anything, it checks
 what you learned before. It sets a target that is just enough for the task in front of you. It
 has you explain the idea back in your own words, and it asks questions instead of handing over
@@ -17,12 +27,31 @@ technique to find the gap, and Socratic questions to dig.
 
 That is all. The rest of this page is for other ways to install it and for keeping your map.
 
-## Why not just use Study Mode?
+## How is this different from study modes?
 
-ChatGPT's Study Mode, Claude's learning mode and Gemini's Guided Learning are good inside one
-chat. This coach keeps a map of what you learned that you own and carry from chat to chat and
-from tool to tool. It starts from that map, so it does not teach you again what you already
-know, and it tells you when to review.
+ChatGPT's Study Mode (the `/study` command in an ordinary chat, not inside a Project) and
+Gemini's Guided Learning are good at teaching inside one chat. Gemini's study notebooks, out since June 2026, go further: a quiz finds your
+level, your goal is split into a plan, and a board shows your progress. If you already study in
+Gemini, try them.
+
+This coach differs in three ways. **You own the map**: it is a short text file or a printed
+page that you keep, not a record held by one company, so it goes with you from chat to chat and
+from tool to tool, and the coach starts from it instead of teaching you again what you know.
+**It runs in an ordinary chat**: a Project or a first message, no app and no terminal. **It
+works in the language you write in**: it was tested in English and Vietnamese, and it gives the
+English term next to yours when a word could mean two things.
+
+## Questions people ask
+
+**Can't I just prompt this myself?** Yes. It is a prompt, and you can read all of it in
+`paste-into-any-chatbot.txt`. What you get is a way of learning that has been checked in
+scripted test sessions, and a map you keep.
+
+**Won't it just agree with me?** It is told to keep a correction when you push back without a
+reason, and to change it when you give one. It can still be wrong: see "What it does not do".
+
+**I don't have time for extra steps.** Say "just tell me" and it answers in a few sentences.
+Say "just do it, no need to explain" and it does the work without coaching.
 
 ## What is in this folder
 
@@ -89,7 +118,7 @@ Here the coach keeps the log for you, in two files that it creates when a sessio
 2. Paste everything in `paste-into-any-chatbot.txt` as your first message.
 3. If you already have a knowledge map, paste it under that text.
 
-Custom GPTs and Gemini Gems are being retired this month, so this package does not use them.
+Custom GPTs and Gemini Gems are being retired in December 2026, so this package does not use them.
 
 ## How to talk to it
 
@@ -120,9 +149,25 @@ You do not need the tool for the habits behind it: name the level you need befor
 explain it back in a few sentences, keep one row for each thing you learned, and recall it
 before you reread it.
 
+### Set a reminder for the review date
+
+The coach cannot send you anything. At the end of a session it asks what you already do that
+could remind you, such as Monday's first coffee, and writes it next to the review date. If you
+also want a nudge, set one yourself:
+
+- Ask your own chatbot: *"Remind me on 14 December to quiz me on what a CDN is."* ChatGPT lets
+  free accounts schedule a task like this, Claude lists scheduled tasks for paid plans, and
+  Gemini is rolling them out. These features change, so check yours.
+- Or put the date in your calendar, with the review question in the note.
+
+One reminder per review is enough. When it comes, open a chat with the coach, paste your map
+and say "Review." Coming back late is fine: it asks one question and does not list what you
+missed.
+
 ## What it does not do
 
 - It does not remember you by itself outside Claude Code. You keep the map and give it back.
+- It does not remind you. Your chatbot or your calendar can (see above).
 - It is not proven to make you learn faster. It is built on methods with strong evidence
   (recalling before rereading, reviewing at growing intervals, explaining it back), but it has
   not been tested with readers yet.
@@ -133,9 +178,9 @@ before you reread it.
 
 The scored tests ran in Claude Code only. Every test ran twice, once with the coach and once
 without it, and the score is the share of written criteria the reply met. In the latest round,
-on 10 December 2026 (fifteen test cases, three runs on each side), the replies met 96% of the
-criteria with the coach and 70% without. Ten of the cases replay a session up to a hard moment,
-such as a wrong explanation or being stuck twice, and score what the coach does next.
+on 10 December 2026 (fourteen test cases, three runs on each side), the replies met 95% of the
+criteria with the coach and 62% without. Several of the cases replay a session up to a hard
+moment, such as a wrong explanation or being stuck twice, and score what the coach does next.
 
 One known gap: in one run out of three, the coach did not switch on by itself when a session
 was being wrapped up. If that happens, say "use the learning coach".
@@ -143,8 +188,8 @@ was being wrapped up. If that happens, say "use the learning coach".
 In the Claude app, the coach was checked on 10 December 2026 through a whole short session:
 upload through Plugins, an explanation with a wrong belief, the fix and the log row.
 
-The Project way was checked on 10 December 2026 in ChatGPT on a paid plan, for a whole short
-session. Not tested yet: a free plan, the text in other chatbots, and Gemini.
+The Project way was checked on 10 and 11 December 2026 in ChatGPT and in Claude, on paid plans,
+for whole short sessions in Vietnamese. Not tested yet: a free plan, the text in other chatbots, and Gemini.
 
 ## Where the method comes from
 
